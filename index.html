@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShuddhDesi Organic Ghee</title>
+
+<style>
+:root{
+  --green:#2d6a4f;
+  --cream:#fdfaf6;
+  --gold:#d4a017;
+  --dark:#1b4332;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:#333}
+
+/* NAV */
+nav{
+  position:fixed;width:100%;background:rgba(255,255,255,.95);
+  display:flex;justify-content:space-between;padding:15px 8%;
+  box-shadow:0 5px 20px rgba(0,0,0,.08);z-index:999
+}
+nav h1{color:var(--dark)}
+nav a{margin-left:20px;text-decoration:none;color:#333}
+
+/* HERO */
+.hero{
+  min-height:100vh;display:flex;align-items:center;
+  justify-content:space-between;padding:120px 8%;flex-wrap:wrap
+}
+.hero-text{max-width:520px}
+.hero-text h2{font-size:3rem;color:var(--dark)}
+.hero-text span{color:var(--gold)}
+.hero-img img{
+  width:360px;border-radius:25px;
+  animation:float 3s ease-in-out infinite
+}
+
+/* SECTION */
+section{padding:90px 8%;text-align:center}
+.cards{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:30px
+}
+.card{
+  background:#fff;padding:25px;border-radius:20px;
+  box-shadow:0 15px 40px rgba(0,0,0,.1)
+}
+
+/* PRODUCT */
+.product img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:15px;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{background:var(--dark);color:#fff;text-align:center;padding:20px}
+
+@keyframes float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-15px)}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>ShuddhDesi</h1>
+  <div>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Pure <span>Organic</span> Ghee</h2>
+    <p>Traditional Bilona method from grass-fed desi cows.</p>
+  </div>
+  <div class="hero-img">
+    <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f">
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <h2>Our Ghee Bottles</h2>
+  <p>Premium packaging with pure goodness inside</p>
+
+  <div class="cards">
+    <div class="card product">
+      <img src="https://images.unsplash.com/photo-1604908554026-88f0d68e66b4">
+      <h3>500 ml Ghee Jar</h3>
+      <p>Perfect for daily use</p>
+    </div>
+    <div class="card product">
+      <img src="https://images.unsplash.com/photo-1604908553807-7b5f7e2b2b8b">
+      <h3>1 Litre Ghee Bottle</h3>
+      <p>Best for families</p>
+    </div>
+    <div class="card product">
+      <img src="https://images.unsplash.com/photo-1541599540903-216a46ca1dc0">
+      <h3>2 Litre Family Pack</h3>
+      <p>Value pack</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Why Our Ghee?</h2>
+  <div class="cards">
+    <div class="card">100% Organic</div>
+    <div class="card">Grass-fed Desi Cows</div>
+    <div class="card">Bilona Method</div>
+    <div class="card">Ayurvedic Approved</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Order farm fresh organic ghee today.</p>
+</section>
+
+<footer>
+  © 2025 ShuddhDesi Organic Ghee
+</footer>
+
+</body>
+</html>
